@@ -261,7 +261,7 @@ body:has(.rd) .site-footer{display:none}
   /* held book overlay */
   .book-overlay{position:fixed;inset:0;z-index:60;touch-action:none;overscroll-behavior:contain}
   .book-overlay[hidden]{display:none}
-  html.book-open,html.book-open 
+  html.book-open{overflow:hidden}
   .book-backdrop{position:absolute;inset:0;background:rgba(10,10,12,.58);opacity:0}
   .held-book{position:fixed;perspective:1200px;pointer-events:none}
   .held-inner{position:absolute;inset:0;transform-style:preserve-3d}
