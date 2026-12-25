@@ -1,8 +1,11 @@
 import type { Metadata } from 'next';
-import { VaultGallery } from '@/components/VaultGallery';
+import { GemsPage } from '@/components/GemsPage';
+import '../redesign.css';
 
-export const metadata: Metadata = { title: 'vault' };
+// The old address for what is now the gems page. Kept working so links
+// already shared still land on the same page.
+export const metadata: Metadata = { title: 'gems' };
 
 export default function Vault() {
-    return <VaultGallery />;
+    return <GemsPage />;
 }

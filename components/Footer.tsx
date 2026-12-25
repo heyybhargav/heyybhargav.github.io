@@ -5,9 +5,9 @@ export function Footer() {
         <footer className="site-footer">
             <span>© {new Date().getFullYear()} {site.name}</span>
             <div className="foot-links">
-                <a href={`mailto:${site.email}`}>Email</a>
-                <a href={site.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                <a href={site.x} target="_blank" rel="noopener noreferrer">X</a>
+                <a href={site.x} target="_blank" rel="noopener noreferrer">x</a>
+                <a href={`mailto:${site.email}`}>email</a>
+                <a href={site.linkedin} target="_blank" rel="noopener noreferrer">linkedin</a>
             </div>
         </footer>
     );
