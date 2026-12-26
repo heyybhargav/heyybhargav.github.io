@@ -143,11 +143,7 @@ body:has(.rd) .site-footer{display:none}
   /* open, harper paperback */
   .spine--open{background:linear-gradient(90deg,#49b83a,#67dd50 22%,#5ad149 78%,#41a833);color:#fff;font-family:var(--serif)}
   .open-author{font-size:1.04em;letter-spacing:.06em}
-  .open-portrait{
-    flex:none;width:calc(100% + .64em);height:3.7em;margin:.7em -.32em;
-    background-image:var(--open-portrait);background-size:cover;background-position:50% 40%;
-  }
-  .open-title{display:flex;gap:.28em;align-items:flex-start}
+  .open-title{display:flex;gap:.28em;align-items:flex-start;margin-top:1.6em}
   .open-sub{font-size:.58em;letter-spacing:.12em;padding-top:.3em}
   .open-word{font-size:1.5em;letter-spacing:.04em}
   .spine--open .logo{border-top:1px solid rgba(255,255,255,.75);padding-top:.55em}

@@ -2,7 +2,7 @@
 import React, { useEffect, useRef } from 'react';
 import { books as booksA } from '@/lib/bookshelf-books-a';
 import { books as booksB } from '@/lib/bookshelf-books-b';
-import { kiteRunnerCover, openPortrait, pachinkoMedallion } from '@/lib/redesign-images';
+import { kiteRunnerCover, pachinkoMedallion } from '@/lib/redesign-images';
 
 const covers = [...booksA, ...booksB].map((b) => b.cover).concat(kiteRunnerCover);
 
@@ -195,11 +195,11 @@ export function Bookshelf() {
     }, []);
 
     return (
-        <div ref={rootRef} style={{ '--open-portrait': `url(${openPortrait})`, '--pachinko-medallion': `url(${pachinkoMedallion})` } as React.CSSProperties}>
+        <div ref={rootRef} style={{ '--pachinko-medallion': `url(${pachinkoMedallion})` } as React.CSSProperties}>
             <div className="shelf">
                 <div className="spines" role="group" aria-label="bookshelf, top shelf">
         <button type="button" className="spine spine--courage" style={{ '--w': 1.18, '--h': '276px' } as React.CSSProperties} aria-haspopup="dialog" aria-label="the courage to be disliked by ichiro kishimi and fumitake koga" data-title="the courage to be disliked" data-author="ichiro kishimi and fumitake koga" data-cover={covers[0]}><span className="spine-art" aria-hidden="true"><span className="courage-lines"><span className="v">THE COURAGE TO</span><span className="v">BE DISLIKED</span></span><span className="courage-authors"><span className="v">Ichiro Kishimi</span><span className="v">and Fumitake Koga</span></span><span className="logo atria-logo">A</span></span></button>
-        <button type="button" className="spine spine--open" style={{ '--w': .92, '--h': '288px' } as React.CSSProperties} aria-haspopup="dialog" aria-label="open by andre agassi" data-title="open" data-author="andre agassi" data-cover={covers[1]}><span className="spine-art" aria-hidden="true"><span className="v open-author">ANDRE AGASSI</span><span className="open-portrait"></span><span className="open-title"><span className="v open-sub">AN AUTOBIOGRAPHY</span><span className="v open-word">OPEN</span></span><span className="logo">Harper</span></span></button>
+        <button type="button" className="spine spine--open" style={{ '--w': .92, '--h': '288px' } as React.CSSProperties} aria-haspopup="dialog" aria-label="open by andre agassi" data-title="open" data-author="andre agassi" data-cover={covers[1]}><span className="spine-art" aria-hidden="true"><span className="v open-author">ANDRE AGASSI</span><span className="open-title"><span className="v open-sub">AN AUTOBIOGRAPHY</span><span className="v open-word">OPEN</span></span><span className="logo">Harper<br />Collins</span></span></button>
         <button type="button" className="spine spine--apple" style={{ '--w': 1.02, '--h': '280px' } as React.CSSProperties} aria-haspopup="dialog" aria-label="apple in china by patrick mcgee" data-title="apple in china" data-author="patrick mcgee" data-cover={covers[2]}><span className="spine-art" aria-hidden="true"><span className="v apple-title">APPLE <span>IN</span> CHINA</span><span className="apple-rule"></span><span className="v apple-author">PATRICK McGEE</span><span className="logo">Simon &amp;<br />Schuster</span></span></button>
         <button type="button" className="spine spine--same" style={{ '--w': .96, '--h': '264px' } as React.CSSProperties} aria-haspopup="dialog" aria-label="same as ever by morgan housel" data-title="same as ever" data-author="morgan housel" data-cover={covers[3]}><span className="spine-art" aria-hidden="true"><span className="v same-title">Same as <span>Ever</span></span><span className="same-infinity">∞</span><span className="same-author">MORGAN<br />HOUSEL</span><span className="logo">Portfolio</span></span></button>
         <button type="button" className="spine spine--norwegian" style={{ '--w': .88, '--h': '276px' } as React.CSSProperties} aria-haspopup="dialog" aria-label="norwegian wood by haruki murakami" data-title="norwegian wood" data-author="haruki murakami" data-cover={covers[4]}><span className="spine-art" aria-hidden="true"><span className="v nor-author"><span className="nor-first">HARUKI</span> MURAKAMI</span><span className="v nor-title">NORWEGIAN WOOD</span><span className="foot"><span className="nor-dot"></span><span className="logo">Vintage</span></span></span></button>
