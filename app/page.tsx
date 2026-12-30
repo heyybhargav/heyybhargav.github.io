@@ -59,8 +59,8 @@ export default function Home() {
                     </div>
                 </div>
                 <p className="intro">
-                    i build products and then figure out how to get them into people&apos;s hands. right now on the
-                    deployments team at <a href="https://bolna.ai" target="_blank" rel="noreferrer">bolna</a>, taking
+                    i study incentives, build products, and deploy them where human behaviour is hardest to change.
+                    right now on the deployments team at <a href="https://bolna.ai" target="_blank" rel="noreferrer">bolna</a>, taking
                     voice AI to indian enterprises. before that, first hire at{' '}
                     <a href="https://provue.ai/" target="_blank" rel="noreferrer">provue</a>, where i built the app and
                     the growth loops behind 350k+ users. iit bombay, economics &apos;24.
